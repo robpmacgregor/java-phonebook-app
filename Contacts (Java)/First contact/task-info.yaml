@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/contacts/Main.java
+    visible: true
+    learner_created: false
+  - name: test/ContactsTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/43/stages/228/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 16 Sep 2025 16:18:44 UTC"
+record: -1
