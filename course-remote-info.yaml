@@ -3,7 +3,7 @@ hyperskill_project:
   ide_files: https://hyperskill.org/api/projects/43/additional-files/additional_files.json
   is_template_based: false
   use_ide: true
-update_date: "Thu, 18 Sep 2025 09:30:02 UTC"
+update_date: "Sat, 20 Sep 2025 07:09:16 UTC"
 stages:
   - id: 228
     step: 5324
@@ -13,7 +13,7 @@ stages:
     is_completed: true
   - id: 230
     step: 5326
-    is_completed: false
+    is_completed: true
   - id: 231
     step: 5327
     is_completed: false
@@ -25,14 +25,14 @@ topics:
       theory_id: 40371
     - title: Abstract and concrete data structures
       theory_id: 16927
-    - title: Operating systems
-      theory_id: 9704
-    - title: Command line overview
-      theory_id: 8977
     - title: "Write, compile, and run"
       theory_id: 3739
     - title: "Basic terms: JVM, JRE, JDK"
       theory_id: 3499
+    - title: Operating systems
+      theory_id: 9704
+    - title: Command line overview
+      theory_id: 8977
     - title: Parameters and options
       theory_id: 9746
     - title: Compile and run Java from CLI
@@ -109,8 +109,6 @@ topics:
       theory_id: 3525
     - title: Iterating over arrays
       theory_id: 3602
-    - title: Introduction to Linux
-      theory_id: 9526
     - title: Characters
       theory_id: 3514
     - title: String
@@ -127,8 +125,8 @@ topics:
       theory_id: 3614
     - title: Hierarchy of exceptions
       theory_id: 3570
-    - title: Environment variables
-      theory_id: 21817
+    - title: Introduction to Linux
+      theory_id: 9526
     - title: What are bugs
       theory_id: 5504
     - title: Introduction to logging

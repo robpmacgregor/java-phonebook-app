@@ -7,8 +7,16 @@ files:
     visible: false
     learner_created: false
 feedback_link: https://hyperskill.org/projects/43/stages/229/implement#comment
-status: Solved
+status: Failed
 feedback:
-  message: Congratulations!
-  time: "Thu, 18 Sep 2025 19:07:07 UTC"
-record: -1
+  message: "Wrong answer in test #5\n\nCan&#39;t add the person\n\nPlease find below\
+    \ the output of your program during this failed test.\nNote that the &#39;&gt;&#39;\
+    \ character indicates the beginning of the input line.\n\n---\n\nEnter action(add,\
+    \ remove, edit, count, info, exit): \n&gt; add\nEnter the type (person, organization):\n\
+    &gt; John\nUnexpected value: John\nEnter action(add, remove, edit, count, info,\
+    \ exit): \n&gt; Smith\nEnter action(add, remove, edit, count, info, exit): \n\
+    &gt; 123 456 789\nEnter action(add, remove, edit, count, info, exit): \n&gt; count\n\
+    The Phone Book has 0 records.\nEnter action(add, remove, edit, count, info, exit):\
+    \ \n&gt; exit"
+  time: "Sat, 20 Sep 2025 07:54:20 UTC"
+record: 2
